@@ -18,9 +18,9 @@ This tool provides:
 
 ## 🎬 Product Showcase (1080p · 60fps)
 
-<video src="https://github.com/xdbu/RhythiaFinder/raw/main/docs/showcase.mp4" poster="docs/screenshots/beatmaps.png" controls muted playsinline width="100%"></video>
+<video src="https://files.catbox.moe/3cb7bj.mp4" poster="docs/screenshots/beatmaps.png" controls muted playsinline width="100%"></video>
 
-👉 **[Watch / Download Studio Showcase Video (`docs/showcase.mp4`)](docs/showcase.mp4)** — instant local search, Quantum filtering, pinned waveform inspector dock, live `rhythia.com` catalog, Recycle Bin cleaner & 5 live languages.
+👉 **[Watch Studio Showcase Video](https://files.catbox.moe/3cb7bj.mp4)** — instant local search, Quantum filtering, pinned waveform inspector dock, live `rhythia.com` catalog, Recycle Bin cleaner & 5 live languages.
 
 ## 📸 Screenshots
 
