@@ -1,0 +1,3 @@
+PySide6>=6.8.0
+pysspm-rhythia>=2.1.0
+numpy>=1.21.0
